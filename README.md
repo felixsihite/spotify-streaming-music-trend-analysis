@@ -84,9 +84,9 @@ spotify_streaming_&_music_trend_analysis/
 |   |-- assets/
 |   |   |-- README.md
 |   |   `-- brand_palette.json
-|   |-- requirements.txt
-|   `-- .streamlit/
-|       `-- config.toml
+|   `-- requirements.txt
+|-- .streamlit/
+|   `-- config.toml
 |-- outputs/
 |   |-- charts/
 |   |-- reports/
