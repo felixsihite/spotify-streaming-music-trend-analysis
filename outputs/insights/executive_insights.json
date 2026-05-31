@@ -1,0 +1,16 @@
+{
+  "headline": "Spotify streaming engagement is concentrated around a small set of high-scale artists, viral tracks, and genre-led listening patterns.",
+  "top_artist_by_streams": "Post Malone",
+  "top_genre_by_streams": "Pop / Contemporary",
+  "top_region_proxy": "North America",
+  "top_listener_segment": "Mainstream Power Listeners",
+  "total_streams_readable": "2731.65B",
+  "average_popularity_score": 71.45,
+  "recommendations": [
+    "Use genre-level stream share to prioritize playlist surfaces and campaign inventory.",
+    "Use artist concentration analysis to identify partnership candidates and catalog anchors.",
+    "Use regional preference proxies to localize recommendation modules and promotion calendars.",
+    "Use viral index monitoring to detect tracks that deserve short-cycle editorial boosts.",
+    "Segment catalog hits separately from emerging opportunities to balance durable retention and discovery."
+  ]
+}

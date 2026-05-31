@@ -1,0 +1,251 @@
+stream_rank,artist,track,album,inferred_genre,simulated_region,streams,views,popularity_score,viral_index,listener_segment,dominant_platform
+1,The Weeknd,Blinding Lights,After Hours,Pop / Contemporary,Asia Pacific,3386520288.0,674164500.0,93.38,52.19,Mainstream Power Listeners,Spotify
+2,Ed Sheeran,Shape of You,÷ (Deluxe),Dance Pop,Asia Pacific,3362005201.0,5908398479.0,97.23,55.6,Mainstream Power Listeners,Youtube
+3,Lewis Capaldi,Someone You Loved,Divinely Uninspired To A Hellish Extent,Acoustic / Folk,Asia Pacific,2634013335.0,586768373.0,91.18,47.75,Mainstream Power Listeners,Spotify
+4,Post Malone,rockstar (feat. 21 Savage),beerbongs & bentleys,Indie / Mood,Europe,2594926619.0,1060220169.0,92.97,51.15,Mainstream Power Listeners,Spotify
+5,Swae Lee,Sunflower - Spider-Man: Into the Spider-Verse,Hollywood's Bleeding,Dance Pop,Latin America,2538329799.0,1977389027.0,94.17,52.28,Mainstream Power Listeners,Spotify
+5,Post Malone,Sunflower - Spider-Man: Into the Spider-Verse,Hollywood's Bleeding,Dance Pop,Europe,2538329799.0,1977389041.0,94.17,52.28,Mainstream Power Listeners,Spotify
+6,Drake,One Dance,Views,Pop / Contemporary,North America,2522431995.0,169288294.0,87.06,45.63,Mainstream Power Listeners,Spotify
+7,Halsey,Closer,Closer,Dance Pop,Europe,2456205158.0,455914466.0,90.98,48.06,Mainstream Power Listeners,Spotify
+7,The Chainsmokers,Closer,Closer,Dance Pop,North America,2456205158.0,455914466.0,90.98,48.06,Mainstream Power Listeners,Spotify
+8,Imagine Dragons,Believer,Evolve,Dance Pop,Asia Pacific,2369272335.0,2369714846.0,95.26,55.56,Mainstream Power Listeners,Youtube
+9,The Kid LAROI,STAY (with Justin Bieber),F*CK LOVE 3+: OVER YOU,Rock / Alt Energy,Asia Pacific,2365777505.0,681211407.0,92.9,53.44,Mainstream Power Listeners,Spotify
+9,Justin Bieber,STAY (with Justin Bieber),F*CK LOVE 3+: OVER YOU,Rock / Alt Energy,Oceania,2365777505.0,681205578.0,92.9,53.44,Mainstream Power Listeners,Spotify
+10,Shawn Mendes,Señorita,Shawn Mendes (Deluxe),Dance Pop,Europe,2336219850.0,1487649395.0,94.47,55.4,Mainstream Power Listeners,Spotify
+10,Camila Cabello,Señorita,Shawn Mendes (Deluxe),Dance Pop,Latin America,2336219850.0,1487650910.0,94.47,55.4,Mainstream Power Listeners,Spotify
+11,Ed Sheeran,Perfect,÷ (Deluxe),Indie / Mood,Europe,2312689776.0,3361086287.0,93.88,50.16,Mainstream Power Listeners,Youtube
+12,Glass Animals,Heat Waves,Dreamland (+ Bonus Levels),Dance Pop,Middle East & Africa,2261464473.0,480089002.0,91.32,50.21,Mainstream Power Listeners,Spotify
+13,James Arthur,Say You Won't Let Go,Back from the Edge,Acoustic / Folk,Oceania,2229658373.0,1506216265.0,91.86,47.09,Mainstream Power Listeners,Spotify
+14,Billie Eilish,bad guy,"WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",Hip-Hop / Rap,Asia Pacific,2203014126.0,1224659786.0,93.57,53.99,Mainstream Power Listeners,Spotify
+15,The Weeknd,Starboy,Starboy,Hip-Hop / Rap,Asia Pacific,2180812000.0,2168809930.0,93.88,52.08,Mainstream Power Listeners,Spotify
+16,Ed Sheeran,Thinking out Loud,x (Wembley Edition),Dance Pop,Middle East & Africa,2154334378.0,3547155867.0,93.93,50.58,Mainstream Power Listeners,Youtube
+17,Juice WRLD,Lucid Dreams,Goodbye & Good Riddance,Live / Performance,Latin America,2148845943.0,872971083.0,89.82,49.59,Mainstream Power Listeners,Spotify
+18,Dua Lipa,Don't Start Now,Future Nostalgia,Dance Pop,Latin America,2136270814.0,635941745.0,92.47,52.63,Mainstream Power Listeners,Spotify
+19,Billie Eilish,lovely (with Khalid),lovely (with Khalid),Acoustic / Folk,North America,2110573779.0,1721400523.0,92.2,48.88,Mainstream Power Listeners,Spotify
+19,Khalid,lovely (with Khalid),lovely (with Khalid),Acoustic / Folk,Latin America,2110573779.0,1721382178.0,92.2,48.88,Mainstream Power Listeners,Spotify
+20,Drake,God's Plan,Scorpion,Live / Performance,Europe,2102889031.0,1467723572.0,93.23,52.18,Mainstream Power Listeners,Spotify
+21,Harry Styles,Watermelon Sugar,Fine Line,Rock / Alt Energy,North America,2096003277.0,328730233.0,91.22,52.29,Mainstream Power Listeners,Spotify
+22,Ed Sheeran,Photograph,x (Wembley Edition),Acoustic / Folk,North America,2067689483.0,1265617910.0,91.25,46.43,Mainstream Power Listeners,Spotify
+23,Queen,Bohemian Rhapsody - Remastered 2011,A Night At The Opera (Deluxe Remastered Version),Indie / Mood,Middle East & Africa,2038872787.0,1575428757.0,92.36,49.29,Mainstream Power Listeners,Spotify
+24,Coldplay,Something Just Like This,Memories...Do Not Open,Pop / Contemporary,Europe,2030825694.0,2118018686.0,93.19,50.57,Mainstream Power Listeners,Youtube
+24,The Chainsmokers,Something Just Like This,Memories...Do Not Open,Pop / Contemporary,North America,2030825694.0,2118024518.0,93.19,50.57,Mainstream Power Listeners,Youtube
+25,Bradley Cooper,Shallow,A Star Is Born Soundtrack,Indie / Mood,Latin America,2004338878.0,1410152179.0,91.62,47.39,Mainstream Power Listeners,Spotify
+25,Lady Gaga,Shallow,A Star Is Born Soundtrack,Indie / Mood,North America,2004338878.0,1410151988.0,91.62,47.39,Mainstream Power Listeners,Spotify
+26,Justin Bieber,Love Yourself,Purpose (Deluxe),Hip-Hop / Rap,Asia Pacific,1975866785.0,273175.0,73.39,29.7,Catalog Loyalists,Spotify
+27,The Neighbourhood,Sweater Weather,I Love You.,Rock / Alt Energy,Middle East & Africa,1974874968.0,665459628.0,91.8,51.04,Mainstream Power Listeners,Spotify
+28,XXXTENTACION,SAD!,?,Pop / Contemporary,Europe,1967774232.0,161013020.0,90.57,56.53,Mainstream Power Listeners,Spotify
+29,Post Malone,Circles,Hollywood's Bleeding,Rock / Alt Energy,Oceania,1958827202.0,542016752.0,91.34,50.25,Mainstream Power Listeners,Spotify
+30,John Legend,All of Me,Love In The Future (Expanded Edition),Acoustic / Folk,Asia Pacific,1944651744.0,2242022292.0,91.79,46.48,Mainstream Power Listeners,Youtube
+31,Imagine Dragons,Thunder,Evolve,Rock / Alt Energy,North America,1900080651.0,1936849342.0,93.55,52.51,Mainstream Power Listeners,Youtube
+32,Ariana Grande,7 rings,"thank u, next",Hip-Hop / Rap,North America,1895706370.0,1241561447.0,92.61,51.88,Mainstream Power Listeners,Spotify
+33,Travis Scott,goosebumps,Birds In The Trap Sing McKnight,Pop / Contemporary,Middle East & Africa,1888027534.0,844013373.0,92.4,52.28,Mainstream Power Listeners,Spotify
+34,XXXTENTACION,Jocelyn Flores,17,Hip-Hop / Rap,Europe,1883955591.0,616989040.0,91.79,51.98,Mainstream Power Listeners,Spotify
+35,Harry Styles,As It Was,Harry's House,Pop / Contemporary,Asia Pacific,1865475968.0,425951157.0,91.35,52.22,Mainstream Power Listeners,Spotify
+36,Camila Cabello,Havana (feat. Young Thug),Camila,Pop / Contemporary,North America,1848654151.0,1052968973.0,92.46,51.95,Mainstream Power Listeners,Spotify
+37,Twenty One Pilots,Stressed Out,Blurryface,Dance Pop,Europe,1833638048.0,2621773189.0,94.56,54.81,Mainstream Power Listeners,Youtube
+38,Lil Uzi Vert,XO Tour Llif3,Luv Is Rage 2,Hip-Hop / Rap,Latin America,1827893074.0,503384393.0,92.03,53.53,Mainstream Power Listeners,Spotify
+39,Dua Lipa,New Rules,Dua Lipa (Deluxe),Dance Pop,Europe,1807370674.0,2809699009.0,94.25,53.64,Mainstream Power Listeners,Youtube
+40,OneRepublic,Counting Stars,Native,Pop / Contemporary,Europe,1805319715.0,3721610307.0,94.29,52.74,Mainstream Power Listeners,Youtube
+41,Bastille,Happier,Happier,Rock / Alt Energy,Oceania,1798354650.0,1048917172.0,93.31,55.07,Mainstream Power Listeners,Spotify
+41,Marshmello,Happier,Happier,Rock / Alt Energy,North America,1798354650.0,1048918185.0,93.31,55.07,Mainstream Power Listeners,Spotify
+42,Avicii,Wake Me Up,TRUE,Rock / Alt Energy,Oceania,1790784163.0,2221205597.0,93.75,53.07,Mainstream Power Listeners,Youtube
+43,Kendrick Lamar,HUMBLE.,DAMN.,Pop / Contemporary,Latin America,1786283585.0,894244864.0,92.39,52.33,Mainstream Power Listeners,Spotify
+44,Passenger,Let Her Go,All The Little Lights,Indie / Mood,North America,1785368454.0,3376086171.0,92.93,49.09,Mainstream Power Listeners,Youtube
+45,Vance Joy,Riptide,Dream Your Life Away (Special Edition),Pop / Contemporary,Latin America,1778913381.0,507419059.0,89.94,46.78,Mainstream Power Listeners,Spotify
+46,Travis Scott,SICKO MODE,ASTROWORLD,Hip-Hop / Rap,North America,1775366284.0,1073868016.0,92.91,53.31,Mainstream Power Listeners,Spotify
+47,The Weeknd,The Hills,Beauty Behind The Madness,Indie / Mood,Europe,1762745054.0,1933920747.0,92.44,49.71,Mainstream Power Listeners,Youtube
+48,Ryan Lewis,Can't Hold Us (feat. Ray Dalton),The Heist,Rock / Alt Energy,North America,1741876368.0,1012205478.0,92.89,53.45,Mainstream Power Listeners,Spotify
+48,Macklemore & Ryan Lewis,Can't Hold Us (feat. Ray Dalton),The Heist,Rock / Alt Energy,North America,1741876368.0,1012205556.0,92.89,53.45,Mainstream Power Listeners,Spotify
+48,Macklemore,Can't Hold Us (feat. Ray Dalton),The Heist,Rock / Alt Energy,Asia Pacific,1741876368.0,1012205370.0,92.89,53.45,Mainstream Power Listeners,Spotify
+49,Justin Bieber,Sorry,Purpose (Deluxe),Rock / Alt Energy,Europe,1740759086.0,3627305503.0,94.26,53.05,Mainstream Power Listeners,Youtube
+50,Olivia Rodrigo,good 4 u,SOUR,Pop / Contemporary,North America,1732870361.0,419252572.0,91.24,52.55,Mainstream Power Listeners,Spotify
+51,DJ Snake,Let Me Love You,Encore,Pop / Contemporary,Asia Pacific,1724608032.0,1207876791.0,91.84,49.74,Mainstream Power Listeners,Spotify
+52,Calvin Harris,One Kiss (with Dua Lipa),One Kiss (with Dua Lipa),Dance Pop,Asia Pacific,1719434482.0,864856288.0,91.96,51.19,Mainstream Power Listeners,Spotify
+52,Dua Lipa,One Kiss (with Dua Lipa),One Kiss (with Dua Lipa),Dance Pop,Europe,1719434482.0,864857344.0,91.96,51.19,Mainstream Power Listeners,Spotify
+53,DJ Snake,Lean On,Peace Is The Mission (Extended),Rock / Alt Energy,North America,1713070715.0,3324834868.0,91.98,52.61,Mainstream Power Listeners,Youtube
+53,MØ,Lean On,Peace Is The Mission (Extended),Rock / Alt Energy,Asia Pacific,1713070715.0,3324835140.0,91.98,52.61,Mainstream Power Listeners,Youtube
+54,Imanbek,Roses - Imanbek Remix,While The World Was Burning,Dance Pop,North America,1708060617.0,253169862.0,90.28,51.03,Mainstream Power Listeners,Spotify
+54,SAINt JHN,Roses - Imanbek Remix,While The World Was Burning,Dance Pop,Middle East & Africa,1708060617.0,35431106.0,84.01,44.79,Mainstream Power Listeners,Spotify
+55,Olivia Rodrigo,drivers license,SOUR,Acoustic / Folk,Latin America,1703268794.0,427748082.0,90.15,49.91,Mainstream Power Listeners,Spotify
+56,Shawn Mendes,Treat You Better,Illuminate,Rock / Alt Energy,Latin America,1697308263.0,2315953928.0,93.15,51.41,Mainstream Power Listeners,Youtube
+57,Post Malone,Better Now,beerbongs & bentleys,Indie / Mood,Latin America,1694007587.0,557333012.0,90.22,47.7,Mainstream Power Listeners,Spotify
+58,Post Malone,Congratulations,Stoney (Deluxe),Rock / Alt Energy,North America,1685298151.0,1490857046.0,92.62,51.47,Mainstream Power Listeners,Spotify
+59,Alan Walker,Faded,Different World,Pop / Contemporary,Middle East & Africa,1683178074.0,3400741854.0,94.22,53.61,Mainstream Power Listeners,Youtube
+60,Sam Smith,Stay With Me,In The Lonely Hour,Acoustic / Folk,Latin America,1682210631.0,1163047373.0,90.09,44.68,Mainstream Power Listeners,Spotify
+61,Halsey,Without Me,Manic,Dance Pop,North America,1666992690.0,720370943.0,91.34,50.61,Mainstream Power Listeners,Spotify
+62,Jack Harlow,INDUSTRY BABY (feat. Jack Harlow),MONTERO,Dance Pop,Oceania,1657583997.0,409870619.0,92.19,56.58,Mainstream Power Listeners,Spotify
+62,Lil Nas X,INDUSTRY BABY (feat. Jack Harlow),MONTERO,Dance Pop,Oceania,1657583997.0,409871124.0,92.19,56.58,Mainstream Power Listeners,Spotify
+63,Mark Ronson,Uptown Funk (feat. Bruno Mars),Uptown Special,Dance Pop,Europe,1653819736.0,4821016218.0,95.21,55.24,Mainstream Power Listeners,Youtube
+64,Maroon 5,Memories,JORDI (Deluxe),Acoustic / Folk,Asia Pacific,1651772677.0,901829354.0,91.18,49.36,Mainstream Power Listeners,Spotify
+65,The Chainsmokers,Don't Let Me Down,Don't Let Me Down,Rock / Alt Energy,North America,1649895796.0,1918194989.0,93.11,52.21,Mainstream Power Listeners,Youtube
+66,Mike Posner,I Took A Pill In Ibiza - Seeb Remix,"At Night, Alone.",Pop / Contemporary,Europe,1649785651.0,1563356710.0,92.66,51.53,Mainstream Power Listeners,Spotify
+67,The Killers,Mr. Brightside,Hot Fuss,Rock / Alt Energy,Asia Pacific,1646743223.0,507699787.0,89.93,47.25,Mainstream Power Listeners,Spotify
+68,Sam Smith,Too Good At Goodbyes,The Thrill Of It All (Special Edition),Acoustic / Folk,Asia Pacific,1646495621.0,1396618983.0,91.06,47.09,Mainstream Power Listeners,Spotify
+69,Imagine Dragons,Demons,Night Visions,Pop / Contemporary,Asia Pacific,1643098973.0,1044202331.0,91.52,49.68,Mainstream Power Listeners,Spotify
+70,DaBaby,Levitating (feat. DaBaby),Future Nostalgia,Rock / Alt Energy,Latin America,1634304018.0,681471624.0,92.03,52.93,Mainstream Power Listeners,Spotify
+71,Ariana Grande,"thank u, next","thank u, next",Pop / Contemporary,Latin America,1634130431.0,749903471.0,92.29,54.4,Mainstream Power Listeners,Spotify
+72,Dua Lipa,Levitating (feat. DaBaby),Future Nostalgia,Rock / Alt Energy,Middle East & Africa,1633339226.0,681471624.0,92.03,52.93,Mainstream Power Listeners,Spotify
+73,Jhayco,DÁKITI,EL ÚLTIMO TOUR DEL MUNDO,Indie / Mood,North America,1620182750.0,1252297875.0,91.55,49.2,Mainstream Power Listeners,Spotify
+74,Lil Nas X,MONTERO (Call Me By Your Name),MONTERO,Hip-Hop / Rap,North America,1618713332.0,518631374.0,92.05,55.53,Mainstream Power Listeners,Spotify
+75,24kGoldn,Mood (feat. iann dior),El Dorado,Pop / Contemporary,Middle East & Africa,1610930267.0,405630276.0,90.99,52.48,Mainstream Power Listeners,Spotify
+76,iann dior,Mood (feat. iann dior),El Dorado,Pop / Contemporary,Asia Pacific,1610396237.0,405630276.0,90.99,52.48,Mainstream Power Listeners,Spotify
+77,Swae Lee,Unforgettable,Jungle Rules,Dance Pop,Asia Pacific,1595733286.0,1497265160.0,92.53,51.48,Mainstream Power Listeners,Spotify
+77,French Montana,Unforgettable,Jungle Rules,Dance Pop,Latin America,1595733286.0,1497263567.0,92.53,51.48,Mainstream Power Listeners,Spotify
+78,Luis Fonsi,Despacito - Remix,VIDA,Hip-Hop / Rap,Latin America,1593687904.0,27619020.0,83.71,45.64,Mainstream Power Listeners,Spotify
+79,Arctic Monkeys,Do I Wanna Know?,AM,Pop / Contemporary,Latin America,1589532270.0,1449470227.0,91.47,48.5,Mainstream Power Listeners,Spotify
+80,BTS,Dynamite,BE,Dance Pop,Europe,1582446481.0,1640945859.0,95.54,63.6,Mainstream Power Listeners,Youtube
+81,XXXTENTACION,Moonlight,?,Acoustic / Folk,North America,1580738184.0,1029202328.0,93.26,56.44,Mainstream Power Listeners,Spotify
+82,Oasis,Wonderwall - Remastered,(What's The Story) Morning Glory? (Deluxe Remastered Edition),Rock / Alt Energy,Middle East & Africa,1568357013.0,5920778.0,82.15,40.65,Mainstream Power Listeners,Spotify
+83,Roddy Ricch,The Box,Please Excuse Me for Being Antisocial,Dance Pop,Europe,1568151331.0,468736698.0,91.37,53.23,Mainstream Power Listeners,Spotify
+84,Bruno Mars,That's What I Like,24K Magic,Dance Pop,North America,1562466168.0,2102232829.0,93.7,54.04,Mainstream Power Listeners,Youtube
+85,Eminem,Till I Collapse,The Eminem Show,Rock / Alt Energy,Asia Pacific,1548871694.0,1931315.0,76.81,33.85,Catalog Loyalists,Spotify
+86,Shawn Mendes,There's Nothing Holdin' Me Back,Illuminate (Deluxe),Dance Pop,Europe,1546722489.0,1168946145.0,92.87,53.76,Mainstream Power Listeners,Spotify
+87,J. Cole,No Role Modelz,2014 Forest Hills Drive,Hip-Hop / Rap,Latin America,1545710370.0,11724138.0,79.69,35.95,Catalog Loyalists,Spotify
+88,Sia,Cheap Thrills,This Is Acting (Deluxe Version),Pop / Contemporary,Asia Pacific,1538447140.0,1788225602.0,92.52,51.11,Mainstream Power Listeners,Youtube
+89,Shawn Mendes,Stitches,Handwritten,Dance Pop,Latin America,1534955467.0,1515227230.0,93.37,54.46,Mainstream Power Listeners,Spotify
+90,Charlie Puth,See You Again (feat. Charlie Puth),See You Again (feat. Charlie Puth),Indie / Mood,North America,1521254554.0,5773798407.0,94.62,53.63,Mainstream Power Listeners,Youtube
+90,Wiz Khalifa,See You Again (feat. Charlie Puth),See You Again (feat. Charlie Puth),Indie / Mood,Middle East & Africa,1521254554.0,5773797147.0,94.62,53.63,Mainstream Power Listeners,Youtube
+91,Nirvana,Smells Like Teen Spirit,Nevermind (Remastered),Rock / Alt Energy,Oceania,1520672936.0,1609991619.0,93.19,53.78,Mainstream Power Listeners,Youtube
+92,Lauv,I Like Me Better,I met you when I was 18. (the playlist),Hip-Hop / Rap,Latin America,1513734559.0,191324161.0,87.83,45.28,Mainstream Power Listeners,Spotify
+93,Lukas Graham,7 Years,Lukas Graham,Live / Performance,Asia Pacific,1512274920.0,1357044606.0,91.85,50.34,Mainstream Power Listeners,Spotify
+94,Jason Mraz,I'm Yours,We Sing. We Dance. We Steal Things.,Acoustic / Folk,Europe,1511693506.0,709138850.0,90.52,48.51,Mainstream Power Listeners,Spotify
+95,Daddy Yankee,Despacito,VIDA,Rock / Alt Energy,North America,1506598267.0,8079646911.0,96.9,59.41,Mainstream Power Listeners,Youtube
+95,Luis Fonsi,Despacito,VIDA,Rock / Alt Energy,Asia Pacific,1506598267.0,8079649362.0,96.9,59.41,Mainstream Power Listeners,Youtube
+96,Maroon 5,Sugar,V,Dance Pop,North America,1502780803.0,3817733132.0,94.48,54.53,Mainstream Power Listeners,Youtube
+97,Queen,Don't Stop Me Now - Remastered 2011,Jazz (Deluxe Remastered Version),Hip-Hop / Rap,Latin America,1493664747.0,810347487.0,91.64,51.56,Mainstream Power Listeners,Spotify
+98,5 Seconds of Summer,Youngblood,Youngblood (Deluxe),Hip-Hop / Rap,Latin America,1492403486.0,207608224.0,88.76,48.16,Mainstream Power Listeners,Spotify
+99,DaBaby,ROCKSTAR (feat. Roddy Ricch),BLAME IT ON BABY,Hip-Hop / Rap,Europe,1490721785.0,163651353.0,88.71,49.29,Mainstream Power Listeners,Spotify
+100,Coldplay,Yellow,Parachutes,Pop / Contemporary,Latin America,1483622308.0,832532409.0,90.55,48.14,Mainstream Power Listeners,Spotify
+101,Justin Timberlake,"CAN'T STOP THE FEELING! (from DreamWorks Animation's ""TROLLS"")",TROLLS (Original Motion Picture Soundtrack),Rock / Alt Energy,Latin America,1480138037.0,1632584281.0,92.41,51.36,Mainstream Power Listeners,Youtube
+102,Billie Eilish,when the party's over,"WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",Acoustic / Folk,Middle East & Africa,1478156307.0,845341855.0,89.77,46.74,Mainstream Power Listeners,Spotify
+103,Twenty One Pilots,Heathens,Heathens,Dance Pop,Europe,1475767872.0,1987866504.0,92.71,51.81,Mainstream Power Listeners,Youtube
+104,Imagine Dragons,Radioactive,Night Visions,Rock / Alt Energy,Asia Pacific,1470259042.0,1426556409.0,91.89,50.46,Mainstream Power Listeners,Spotify
+105,Adele,Someone Like You,21,Acoustic / Folk,Latin America,1468111036.0,1958083020.0,91.26,47.4,Mainstream Power Listeners,Youtube
+106,Charlie Puth,We Don't Talk Anymore (feat. Selena Gomez),Nine Track Mind,Acoustic / Folk,Europe,1468031758.0,2925709616.0,92.66,50.18,Mainstream Power Listeners,Youtube
+107,Journey,Don't Stop Believin',Escape (Bonus Track Version),Live / Performance,Middle East & Africa,1466430410.0,643260.0,74.63,31.42,Catalog Loyalists,Spotify
+108,Coldplay,The Scientist,A Rush of Blood to the Head,Acoustic / Folk,North America,1465980600.0,1082588109.0,90.14,46.05,Mainstream Power Listeners,Spotify
+109,Bruno Mars,Just the Way You Are,Doo-Wops & Hooligans,Rock / Alt Energy,North America,1464356586.0,1792439997.0,92.36,50.98,Mainstream Power Listeners,Youtube
+110,Eminem,Without Me,The Eminem Show,Dance Pop,Europe,1457351902.0,1590485349.0,93.09,53.76,Mainstream Power Listeners,Youtube
+111,J Balvin,I Like It,Invasion of Privacy,Dance Pop,North America,1456860581.0,1524946021.0,92.92,53.36,Mainstream Power Listeners,Youtube
+111,Cardi B,I Like It,Invasion of Privacy,Dance Pop,Europe,1456860581.0,1524947139.0,92.92,53.36,Mainstream Power Listeners,Youtube
+112,Charlie Puth,Attention,Voicenotes,Dance Pop,Europe,1453272135.0,1435380634.0,92.53,52.44,Mainstream Power Listeners,Spotify
+113,Sam Smith,I'm Not The Only One,In The Lonely Hour,Pop / Contemporary,Europe,1446878711.0,1509259073.0,90.98,47.5,Mainstream Power Listeners,Youtube
+114,Lewis Capaldi,Before You Go,Divinely Uninspired To A Hellish Extent (Extended Edition),Acoustic / Folk,North America,1444996691.0,309582465.0,88.21,45.15,Mainstream Power Listeners,Spotify
+115,Linkin Park,In the End,Hybrid Theory (Bonus Edition),Rock / Alt Energy,Europe,1444841705.0,1487186392.0,92.42,52.07,Mainstream Power Listeners,Youtube
+116,Queen,Another One Bites The Dust - Remastered 2011,The Game (Deluxe Remastered Version),Hip-Hop / Rap,Asia Pacific,1443216194.0,568678121.0,90.78,50.44,Mainstream Power Listeners,Spotify
+117,Bruno Mars,When I Was Your Man,Unorthodox Jukebox,Acoustic / Folk,Europe,1439566947.0,1237507463.0,90.15,45.78,Mainstream Power Listeners,Spotify
+118,Mariah Carey,All I Want for Christmas Is You,Merry Christmas,Pop / Contemporary,North America,1437977604.0,753218999.0,90.21,47.75,Mainstream Power Listeners,Spotify
+119,Post Malone,I Fall Apart,Stoney (Deluxe),Indie / Mood,North America,1433983524.0,2050936.0,76.67,33.95,Mood Streamers,Spotify
+120,Doja Cat,Kiss Me More (feat. SZA),Planet Her,Dance Pop,Asia Pacific,1432428018.0,397956072.0,90.55,51.46,Mainstream Power Listeners,Spotify
+121,Tom Odell,Another Love,Long Way Down (Deluxe),Acoustic / Folk,North America,1425072547.0,631458357.0,89.39,46.18,Mainstream Power Listeners,Spotify
+122,benny blanco,Eastside (with Halsey & Khalid),FRIENDS KEEP SECRETS,Hip-Hop / Rap,Asia Pacific,1424962511.0,632403061.0,89.09,44.91,Mainstream Power Listeners,Spotify
+122,Khalid,Eastside (with Halsey & Khalid),FRIENDS KEEP SECRETS,Hip-Hop / Rap,Asia Pacific,1424962511.0,632400004.0,89.09,44.91,Mainstream Power Listeners,Spotify
+122,Halsey,Eastside (with Halsey & Khalid),FRIENDS KEEP SECRETS,Hip-Hop / Rap,Europe,1424962511.0,4640160.0,81.32,41.39,Catalog Loyalists,Spotify
+123,Dean Lewis,Be Alright,A Place We Knew,Acoustic / Folk,Asia Pacific,1411301562.0,230880235.0,87.9,45.25,Mainstream Power Listeners,Spotify
+124,Twenty One Pilots,Ride,Blurryface,Pop / Contemporary,North America,1406987627.0,1355366324.0,92.16,51.82,Mainstream Power Listeners,Spotify
+125,The Police,Every Breath You Take,Synchronicity (Remastered 2003),Dance Pop,North America,1404555748.0,1046412529.0,90.83,48.53,Mainstream Power Listeners,Spotify
+126,Sia,Chandelier,1000 Forms Of Fear (Deluxe Version),Rock / Alt Energy,Europe,1404231856.0,2581536372.0,93.05,52.13,Mainstream Power Listeners,Youtube
+127,Ed Sheeran,Bad Habits,=,Dance Pop,Latin America,1401517917.0,476163563.0,90.88,51.73,Mainstream Power Listeners,Spotify
+128,Felix Jaehn,Cheerleader - Felix Jaehn Remix Radio Edit,Me 4 U: The Remixes,Dance Pop,Oceania,1400372645.0,1221725915.0,91.88,51.24,Mainstream Power Listeners,Spotify
+129,Guns N' Roses,Sweet Child O' Mine,Appetite For Destruction,Rock / Alt Energy,Latin America,1397611294.0,1479702797.0,92.14,51.32,Mainstream Power Listeners,Youtube
+130,Danny Ocean,Me Rehúso,54+1,Rock / Alt Energy,Latin America,1395856556.0,190716185.0,88.26,46.91,Mainstream Power Listeners,Spotify
+131,Lil Nas X,Old Town Road - Remix,7 EP,Dance Pop,Europe,1393903455.0,1069327095.0,92.4,53.7,Mainstream Power Listeners,Spotify
+131,Billy Ray Cyrus,Old Town Road - Remix,7 EP,Dance Pop,Middle East & Africa,1393903455.0,668632217.0,92.2,55.72,Mainstream Power Listeners,Spotify
+132,Foster The People,Pumped Up Kicks,Torches,Dance Pop,North America,1393746825.0,921285433.0,92.48,54.39,Mainstream Power Listeners,Spotify
+133,Ava Max,Sweet but Psycho,Heaven & Hell,Dance Pop,North America,1393471159.0,835090988.0,91.38,51.2,Mainstream Power Listeners,Spotify
+134,Calvin Harris,This Is What You Came For,This Is What You Came For,Rock / Alt Energy,Europe,1389243583.0,2626029906.0,93.05,52.1,Mainstream Power Listeners,Youtube
+134,Rihanna,This Is What You Came For,This Is What You Came For,Rock / Alt Energy,Asia Pacific,1389243583.0,2626029906.0,93.05,52.1,Mainstream Power Listeners,Youtube
+135,beabadoobee,death bed (coffee for your head),death bed (coffee for your head),Acoustic / Folk,Europe,1386081346.0,562341931.0,90.23,49.85,Mainstream Power Listeners,Spotify
+136,Post Malone,Wow.,Hollywood's Bleeding,Hip-Hop / Rap,North America,1385120327.0,299045602.0,88.86,47.35,Mainstream Power Listeners,Spotify
+137,DJ Snake,"Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)",Carte Blanche,Hip-Hop / Rap,North America,1379765140.0,2414201716.0,93.79,54.86,Mainstream Power Listeners,Youtube
+137,Selena Gomez,"Taki Taki (with Selena Gomez, Ozuna & Cardi B)","Taki Taki (with Selena Gomez, Ozuna & Cardi B)",Hip-Hop / Rap,Asia Pacific,1379765140.0,2414201310.0,93.79,54.86,Mainstream Power Listeners,Youtube
+137,Ozuna,"Taki Taki (with Selena Gomez, Ozuna & Cardi B)","Taki Taki (with Selena Gomez, Ozuna & Cardi B)",Hip-Hop / Rap,Asia Pacific,1379765140.0,2414202125.0,93.79,54.86,Mainstream Power Listeners,Youtube
+138,Sia,Dusk Till Dawn (feat. Sia) - Radio Edit,Icarus Falls,Indie / Mood,North America,1378235205.0,1953769806.0,91.62,49.04,Mainstream Power Listeners,Youtube
+138,ZAYN,Dusk Till Dawn (feat. Sia) - Radio Edit,Icarus Falls,Indie / Mood,Europe,1378235205.0,1953780291.0,91.62,49.04,Mainstream Power Listeners,Youtube
+139,Justin Bieber,What Do You Mean?,Purpose (Deluxe),Acoustic / Folk,Europe,1377607834.0,2218679460.0,92.94,52.48,Mainstream Power Listeners,Youtube
+140,The Weeknd,Save Your Tears,After Hours,Rock / Alt Energy,Asia Pacific,1368121562.0,1060159754.0,92.05,52.52,Mainstream Power Listeners,Spotify
+141,Dua Lipa,IDGAF,Dua Lipa (Deluxe),Dance Pop,North America,1364542951.0,803009425.0,90.86,49.89,Mainstream Power Listeners,Spotify
+142,Dua Lipa,Cold Heart - PNAU Remix,The Lockdown Sessions,Dance Pop,Asia Pacific,1357658479.0,396917121.0,90.09,49.96,Mainstream Power Listeners,Spotify
+142,PNAU,Cold Heart - PNAU Remix,The Lockdown Sessions,Dance Pop,Asia Pacific,1357658479.0,396916162.0,90.09,49.96,Mainstream Power Listeners,Spotify
+142,Elton John,Cold Heart - PNAU Remix,The Lockdown Sessions,Dance Pop,Asia Pacific,1357658479.0,396909270.0,90.09,49.96,Mainstream Power Listeners,Spotify
+143,TOTO,Africa,Toto IV,Pop / Contemporary,Oceania,1355029865.0,837316595.0,90.43,48.43,Mainstream Power Listeners,Spotify
+144,ZAYN,I Don’t Wanna Live Forever (Fifty Shades Darker),reputation Stadium Tour Surprise Song Playlist,Indie / Mood,Europe,1344026787.0,690577147.0,89.9,47.66,Mainstream Power Listeners,Spotify
+145,Arizona Zervas,ROXANNE,ROXANNE,Live / Performance,Europe,1337123292.0,195460895.0,88.41,48.1,Mainstream Power Listeners,Spotify
+146,Panic! At The Disco,High Hopes,Pray for the Wicked,Rock / Alt Energy,Oceania,1336763515.0,713176007.0,91.18,51.58,Mainstream Power Listeners,Spotify
+147,Justin Bieber,Peaches (feat. Daniel Caesar & Giveon),Justice,Live / Performance,North America,1335838557.0,618919778.0,90.72,51.03,Mainstream Power Listeners,Spotify
+147,Daniel Caesar,Peaches (feat. Daniel Caesar & Giveon),Justice,Live / Performance,Europe,1335838557.0,618920271.0,90.72,51.03,Mainstream Power Listeners,Spotify
+147,Giveon,Peaches (feat. Daniel Caesar & Giveon),Justice,Live / Performance,Middle East & Africa,1335838557.0,618921903.0,90.72,51.03,Mainstream Power Listeners,Spotify
+148,Ellie Goulding,"Love Me Like You Do - From ""Fifty Shades Of Grey""",Delirium (Deluxe),Pop / Contemporary,Oceania,1327271339.0,151374280.0,83.94,40.88,Mainstream Power Listeners,Spotify
+149,Coldplay,Viva La Vida,Viva La Vida or Death and All His Friends,Pop / Contemporary,Middle East & Africa,1325575712.0,789581468.0,90.45,48.9,Mainstream Power Listeners,Spotify
+150,Marshmello,Silence,Silence,Rock / Alt Energy,North America,1322057199.0,129183867.0,87.25,45.98,Mainstream Power Listeners,Spotify
+150,Khalid,Silence,Silence,Rock / Alt Energy,North America,1322057199.0,129183587.0,87.25,45.98,Mainstream Power Listeners,Spotify
+151,Gotye,Somebody That I Used To Know,Making Mirrors,Acoustic / Folk,Asia Pacific,1318267448.0,2057215604.0,93.02,53.44,Mainstream Power Listeners,Youtube
+151,Kimbra,Somebody That I Used To Know,Making Mirrors,Acoustic / Folk,North America,1318267448.0,2057216266.0,93.02,53.44,Mainstream Power Listeners,Youtube
+152,Clean Bandit,Rockabye (feat. Sean Paul & Anne-Marie),What Is Love? (Deluxe Edition),Live / Performance,Latin America,1312649614.0,2761229559.0,93.11,52.51,Mainstream Power Listeners,Youtube
+153,KAROL G,Tusa,KG0516,Hip-Hop / Rap,Europe,1311745832.0,1403774645.0,92.38,52.89,Mainstream Power Listeners,Youtube
+153,Nicki Minaj,Tusa,KG0516,Hip-Hop / Rap,Asia Pacific,1311745832.0,1403774448.0,92.38,52.89,Mainstream Power Listeners,Youtube
+154,Grey,The Middle,The Middle,Pop / Contemporary,North America,1307438756.0,124308981.0,87.08,45.4,Mainstream Power Listeners,Spotify
+154,Maren Morris,The Middle,The Middle,Pop / Contemporary,Asia Pacific,1307438756.0,124309033.0,87.08,45.4,Mainstream Power Listeners,Spotify
+154,Zedd,The Middle,The Middle,Pop / Contemporary,Asia Pacific,1307438756.0,124308681.0,87.08,45.4,Mainstream Power Listeners,Spotify
+155,Future,Mask Off,FUTURE,Hip-Hop / Rap,Latin America,1306688750.0,568526947.0,90.46,50.53,Mainstream Power Listeners,Spotify
+156,Adele,Rolling in the Deep,21,Dance Pop,North America,1303798870.0,2160008518.0,92.8,52.52,Mainstream Power Listeners,Youtube
+157,Michael Jackson,Billie Jean,Thriller,Dance Pop,North America,1302677366.0,1300732161.0,92.61,53.9,Mainstream Power Listeners,Spotify
+158,Maroon 5,Payphone,Overexposed (Deluxe),Dance Pop,North America,1302191678.0,814693726.0,91.19,51.16,Mainstream Power Listeners,Spotify
+159,Harry Styles,Adore You,Fine Line,Rock / Alt Energy,North America,1301489342.0,355570532.0,89.58,49.44,Mainstream Power Listeners,Spotify
+160,a-ha,Take on Me,Hunting High and Low,Pop / Contemporary,Asia Pacific,1299777688.0,1602170613.0,92.62,53.07,Mainstream Power Listeners,Youtube
+161,Bruno Mars,Locked out of Heaven,Unorthodox Jukebox,Dance Pop,Latin America,1291353645.0,953668445.0,91.7,52.15,Mainstream Power Listeners,Spotify
+162,Khalid,Young Dumb & Broke,American Teen,Pop / Contemporary,Europe,1290687019.0,886349984.0,90.78,49.67,Mainstream Power Listeners,Spotify
+163,XXXTENTACION,Fuck Love (feat. Trippie Redd),17,Indie / Mood,Latin America,1289647867.0,384167759.0,89.98,50.77,Mainstream Power Listeners,Spotify
+164,Childish Gambino,Redbone,"""Awaken, My Love!""",Dance Pop,Latin America,1289058411.0,607523565.0,90.34,49.79,Mainstream Power Listeners,Spotify
+165,Travis Scott,HIGHEST IN THE ROOM,HIGHEST IN THE ROOM,Indie / Mood,North America,1285619093.0,559940711.0,89.38,47.52,Mainstream Power Listeners,Spotify
+166,Willy William,Mi Gente,Vibras,Pop / Contemporary,North America,1285404998.0,3179386245.0,92.98,51.83,Mainstream Power Listeners,Youtube
+167,WALK THE MOON,Shut Up and Dance,TALKING IS HARD,Rock / Alt Energy,Middle East & Africa,1283596592.0,408341372.0,89.53,48.56,Mainstream Power Listeners,Spotify
+168,Avicii,The Nights,The Days / Nights,Rock / Alt Energy,North America,1283342035.0,1981963.0,77.03,35.72,Catalog Loyalists,Spotify
+169,Anne-Marie,FRIENDS,FRIENDS,Rock / Alt Energy,Latin America,1274551265.0,994084110.0,91.86,53.08,Mainstream Power Listeners,Spotify
+169,Marshmello,FRIENDS,FRIENDS,Rock / Alt Energy,Asia Pacific,1274551265.0,994084517.0,91.86,53.08,Mainstream Power Listeners,Spotify
+170,XXXTENTACION,Everybody Dies In Their Nightmares,17,Acoustic / Folk,North America,1272437242.0,290214.0,73.74,34.43,Mood Streamers,Spotify
+171,Anne-Marie,2002,Speak Your Mind (Deluxe),Pop / Contemporary,North America,1270986108.0,729409155.0,90.53,49.7,Mainstream Power Listeners,Spotify
+172,Fifth Harmony,Work from Home (feat. Ty Dolla $ign),7/27 (Deluxe),Dance Pop,Europe,1270912565.0,2666673882.0,92.96,52.43,Mainstream Power Listeners,Youtube
+173,David Guetta,Titanium (feat. Sia),Nothing but the Beat 2.0,Rock / Alt Energy,Asia Pacific,1270523403.0,1659258469.0,91.85,50.77,Mainstream Power Listeners,Youtube
+174,Christina Perri,A Thousand Years,A Thousand Years,Indie / Mood,Asia Pacific,1261326446.0,2213836289.0,91.55,48.99,Mainstream Power Listeners,Youtube
+175,Bad Bunny,LA CANCIÓN,OASIS,Hip-Hop / Rap,Europe,1258594026.0,625768136.0,89.76,47.87,Mainstream Power Listeners,Spotify
+175,J Balvin,LA CANCIÓN,OASIS,Hip-Hop / Rap,Asia Pacific,1258594026.0,625767664.0,87.76,47.86,Mainstream Power Listeners,Spotify
+176,Beyoncé,Halo,I AM...SASHA FIERCE,Pop / Contemporary,North America,1257746758.0,1357273902.0,90.99,48.94,Mainstream Power Listeners,Youtube
+177,The Weeknd,Call Out My Name,"My Dear Melancholy,",Indie / Mood,Asia Pacific,1252112924.0,838360134.0,89.92,47.51,Mainstream Power Listeners,Spotify
+178,NF,Let You Down,Perception,Pop / Contemporary,Latin America,1248081569.0,230298585.0,88.81,49.3,Mainstream Power Listeners,Spotify
+179,Billie Eilish,everything i wanted,everything i wanted,Electronic / Instrumental,North America,1247913202.0,315642357.0,88.39,47.39,Mainstream Power Listeners,Spotify
+180,Queen,Under Pressure - Remastered 2011,Hot Space (Deluxe Remastered Version),Pop / Contemporary,Europe,1244601242.0,218279630.0,87.88,46.13,Mainstream Power Listeners,Spotify
+181,Khalid,Beautiful People (feat. Khalid),No.6 Collaborations Project,Hip-Hop / Rap,Asia Pacific,1241240312.0,353454004.0,88.84,47.36,Mainstream Power Listeners,Spotify
+182,Måneskin,Beggin',Chosen,Rock / Alt Energy,Oceania,1238656759.0,13190572.0,81.38,43.24,Catalog Loyalists,Spotify
+183,Gigi D'Agostino,In My Mind,In My Mind,Rock / Alt Energy,Latin America,1232909090.0,21056185.0,81.86,43.12,Discovery Seekers,Spotify
+184,Eminem,The Real Slim Shady,The Marshall Mathers LP,Dance Pop,Asia Pacific,1232567233.0,777507160.0,91.44,52.57,Mainstream Power Listeners,Spotify
+185,Bastille,Pompeii,Bad Blood,Pop / Contemporary,Europe,1229480697.0,711949767.0,90.81,50.96,Mainstream Power Listeners,Spotify
+186,Eagles,Hotel California - 2013 Remaster,Hotel California (2013 Remaster),Pop / Contemporary,Asia Pacific,1225904497.0,258787217.0,86.94,42.56,Mainstream Power Listeners,Spotify
+187,The White Stripes,Seven Nation Army,Elephant,Indie / Mood,North America,1224350356.0,531538957.0,89.69,48.73,Mainstream Power Listeners,Spotify
+188,Lord Huron,The Night We Met,Strange Trails,Acoustic / Folk,Europe,1223356565.0,195164043.0,86.33,42.3,Mainstream Power Listeners,Spotify
+189,Khalid,Location,American Teen,Hip-Hop / Rap,North America,1221083395.0,544666810.0,88.79,45.71,Mainstream Power Listeners,Spotify
+190,Clean Bandit,Symphony (feat. Zara Larsson),What Is Love? (Deluxe Edition),Pop / Contemporary,North America,1220003456.0,1207659517.0,91.15,50.06,Mainstream Power Listeners,Spotify
+190,Zara Larsson,Symphony (feat. Zara Larsson),What Is Love? (Deluxe Edition),Pop / Contemporary,Europe,1220003456.0,1207659517.0,91.15,50.06,Mainstream Power Listeners,Spotify
+191,Martin Garrix,In the Name of Love,In the Name of Love,Live / Performance,Europe,1218983885.0,740821619.0,90.02,48.71,Mainstream Power Listeners,Spotify
+191,Bebe Rexha,In the Name of Love,In the Name of Love,Live / Performance,Latin America,1218983885.0,740821619.0,90.02,48.71,Mainstream Power Listeners,Spotify
+192,Alec Benjamin,Let Me Down Slowly,Narrated For You,Acoustic / Folk,Asia Pacific,1215187779.0,451014608.0,89.58,49.59,Mainstream Power Listeners,Spotify
+193,Tainy,Callaita,Un Verano Sin Ti,Hip-Hop / Rap,Asia Pacific,1214940413.0,0.0,52.62,9.14,Catalog Loyalists,Spotify
+194,Florida Georgia Line,Meant to Be (feat. Florida Georgia Line),Expectations,Rock / Alt Energy,Oceania,1213620946.0,1103931383.0,91.13,50.27,Mainstream Power Listeners,Spotify
+194,Bebe Rexha,Meant to Be (feat. Florida Georgia Line),Expectations,Rock / Alt Energy,Europe,1213620946.0,1103931482.0,91.13,50.27,Mainstream Power Listeners,Spotify
+195,Logic,1-800-273-8255,Everybody,Acoustic / Folk,Asia Pacific,1212602895.0,437707104.0,89.59,49.67,Mainstream Power Listeners,Spotify
+196,XXXTENTACION,changes,?,Acoustic / Folk,Asia Pacific,1212441344.0,3578932.0,74.97,29.96,Mood Streamers,Spotify
+197,The Weeknd,Die For You,Starboy,Pop / Contemporary,North America,1198565512.0,57996459.0,86.11,47.27,Mainstream Power Listeners,Spotify
+198,Adele,Easy On Me,30,Acoustic / Folk,Latin America,1198067568.0,328122505.0,88.85,49.35,Mainstream Power Listeners,Spotify
+199,"Earth, Wind & Fire",September,"The Best Of Earth, Wind & Fire Vol. 1",Rock / Alt Energy,North America,1197921844.0,641407658.0,91.32,53.08,Mainstream Power Listeners,Spotify
+200,Linkin Park,Numb,Meteora,Rock / Alt Energy,Europe,1195213410.0,1928733776.0,92.23,51.92,Mainstream Power Listeners,Youtube
+201,Harry Styles,Sign of the Times,Harry Styles,Indie / Mood,Asia Pacific,1193530938.0,1056844449.0,90.68,49.42,Mainstream Power Listeners,Spotify
+202,Tame Impala,The Less I Know The Better,Currents,Pop / Contemporary,Middle East & Africa,1192234379.0,124534946.0,87.31,46.82,Mainstream Power Listeners,Spotify
+203,Juice WRLD,All Girls Are The Same,Goodbye & Good Riddance,Hip-Hop / Rap,Europe,1191600457.0,288201118.0,86.8,48.58,Mainstream Power Listeners,Spotify
+204,Jonas Brothers,Sucker,Happiness Begins,Dance Pop,Asia Pacific,1191462347.0,355402294.0,90.94,55.08,Mainstream Power Listeners,Spotify
+205,Tyga,Taste (feat. Offset),Legendary,Pop / Contemporary,Middle East & Africa,1190427652.0,1404098315.0,91.26,49.97,Mainstream Power Listeners,Youtube
+206,Bruno Mars,24K Magic,24K Magic,Dance Pop,North America,1188857393.0,1560261356.0,92.2,52.47,Mainstream Power Listeners,Youtube
+207,Marshmello,Wolves,Wolves,Rock / Alt Energy,Asia Pacific,1186630029.0,495424845.0,90.05,50.38,Mainstream Power Listeners,Spotify
+207,Selena Gomez,Wolves,Wolves,Rock / Alt Energy,Asia Pacific,1186630029.0,495424374.0,90.05,50.38,Mainstream Power Listeners,Spotify
+208,AC/DC,Back In Black,Back In Black,Pop / Contemporary,Europe,1182379398.0,915158054.0,90.78,50.13,Mainstream Power Listeners,Spotify
+209,Farruko,Pepas,La 167,Rock / Alt Energy,Europe,1174282383.0,518925108.0,90.1,50.3,Mainstream Power Listeners,Spotify
+210,XXXTENTACION,Look At Me!,Look At Me!,Hip-Hop / Rap,North America,1172690019.0,97280777.0,88.23,53.78,Mainstream Power Listeners,Spotify

@@ -1,0 +1,10 @@
+{
+  "source_file": "D:\\Project\\Data Analyst\\spotify_streaming_&_music_trend_analysis\\data\\raw\\cleaned_dataset.csv",
+  "raw_rows": 20594,
+  "raw_columns": 24,
+  "processed_rows": 20593,
+  "processed_columns": 55,
+  "duplicate_rows_removed": 1,
+  "missing_values_after_processing": 0,
+  "engineered_fields_note": "Genre, region, listener segment, and month fields are deterministic analytical proxies because the Kaggle extract does not provide native listener, geography, or timestamp dimensions."
+}

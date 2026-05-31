@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="44%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#151029"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1144" height="668" rx="8" fill="#0d1b2e" opacity="0.82" stroke="#26364f"/>
+  <rect x="28" y="26" width="1144" height="5" fill="url(#accent)"/>
+  <text x="54" y="72" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">Top Artists by Streams</text>
+  <text x="54" y="103" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Artist ranking view for partnership and catalog prioritization</text>
+  <text x="64" y="168" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Post Malone</text>
+  <rect x="270" y="150" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="150" width="820.0" height="24" rx="6" fill="#22d3ee" filter="url(#glow)" opacity="0.92"/>
+  <text x="1100.0" y="167" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">15.25B</text>
+  <text x="64" y="210" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Ed Sheeran</text>
+  <rect x="270" y="192" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="192" width="774.0" height="24" rx="6" fill="#a855f7" filter="url(#glow)" opacity="0.92"/>
+  <text x="1054.0" y="209" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">14.39B</text>
+  <text x="64" y="252" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Dua Lipa</text>
+  <rect x="270" y="234" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="234" width="720.9" height="24" rx="6" fill="#34d399" filter="url(#glow)" opacity="0.92"/>
+  <text x="1000.9" y="251" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">13.41B</text>
+  <text x="64" y="294" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">XXXTENTACION</text>
+  <rect x="270" y="276" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="276" width="711.0" height="24" rx="6" fill="#3b82f6" filter="url(#glow)" opacity="0.92"/>
+  <text x="991.0" y="293" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">13.22B</text>
+  <text x="64" y="336" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">The Weeknd</text>
+  <rect x="270" y="318" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="318" width="700.7" height="24" rx="6" fill="#fb4d67" filter="url(#glow)" opacity="0.92"/>
+  <text x="980.7" y="335" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">13.03B</text>
+  <text x="64" y="378" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Justin Bieber</text>
+  <rect x="270" y="360" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="360" width="650.4" height="24" rx="6" fill="#f59e0b" filter="url(#glow)" opacity="0.92"/>
+  <text x="930.4" y="377" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">12.10B</text>
+  <text x="64" y="420" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Imagine Dragons</text>
+  <rect x="270" y="402" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="402" width="637.6" height="24" rx="6" fill="#ec4899" filter="url(#glow)" opacity="0.92"/>
+  <text x="917.6" y="419" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">11.86B</text>
+  <text x="64" y="462" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Coldplay</text>
+  <rect x="270" y="444" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="444" width="633.3" height="24" rx="6" fill="#14b8a6" filter="url(#glow)" opacity="0.92"/>
+  <text x="913.3" y="461" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">11.78B</text>
+  <text x="64" y="504" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Khalid</text>
+  <rect x="270" y="486" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="486" width="612.2" height="24" rx="6" fill="#22d3ee" filter="url(#glow)" opacity="0.92"/>
+  <text x="892.2" y="503" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">11.39B</text>
+  <text x="64" y="546" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Bruno Mars</text>
+  <rect x="270" y="528" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="528" width="585.9" height="24" rx="6" fill="#a855f7" filter="url(#glow)" opacity="0.92"/>
+  <text x="865.9" y="545" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">10.90B</text>
+  <text x="64" y="588" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Ariana Grande</text>
+  <rect x="270" y="570" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="570" width="583.8" height="24" rx="6" fill="#34d399" filter="url(#glow)" opacity="0.92"/>
+  <text x="863.8" y="587" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">10.86B</text>
+  <text x="64" y="630" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Billie Eilish</text>
+  <rect x="270" y="612" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="612" width="577.8" height="24" rx="6" fill="#3b82f6" filter="url(#glow)" opacity="0.92"/>
+  <text x="857.8" y="629" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">10.75B</text>
+  <text x="1146" y="685" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Spotify Streaming &amp; Music Trend Analysis</text>
+</svg>

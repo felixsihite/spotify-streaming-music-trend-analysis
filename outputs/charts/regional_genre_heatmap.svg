@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="44%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#151029"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1144" height="668" rx="8" fill="#0d1b2e" opacity="0.82" stroke="#26364f"/>
+  <rect x="28" y="26" width="1144" height="5" fill="url(#accent)"/>
+  <text x="54" y="72" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">Regional Genre Preference Heatmap</text>
+  <text x="54" y="103" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Genre x region proxy stream matrix for localized recommendation strategy</text>
+  <text x="312.5" y="142" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="12">Asia Pacific</text>
+  <text x="437.5" y="142" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="12">Europe</text>
+  <text x="562.5" y="142" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="12">Latin America</text>
+  <text x="687.5" y="142" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="12">Middle East &amp; Af</text>
+  <text x="812.5" y="142" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="12">North America</text>
+  <text x="937.5" y="142" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="12">Oceania</text>
+  <text x="232" y="190" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Acoustic / Folk</text>
+  <rect x="250" y="160" width="120" height="43" rx="6" fill="rgb(51,171,191)" opacity="0.90"/>
+  <text x="309.5" y="188" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">60.10B</text>
+  <rect x="375" y="160" width="120" height="43" rx="6" fill="rgb(52,175,195)" opacity="0.90"/>
+  <text x="434.5" y="188" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">66.29B</text>
+  <rect x="500" y="160" width="120" height="43" rx="6" fill="rgb(46,159,181)" opacity="0.90"/>
+  <text x="559.5" y="188" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">43.47B</text>
+  <rect x="625" y="160" width="120" height="43" rx="6" fill="rgb(40,142,166)" opacity="0.90"/>
+  <text x="684.5" y="188" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">25.29B</text>
+  <rect x="750" y="160" width="120" height="43" rx="6" fill="rgb(54,179,199)" opacity="0.90"/>
+  <text x="809.5" y="188" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">72.84B</text>
+  <rect x="875" y="160" width="120" height="43" rx="6" fill="rgb(36,132,157)" opacity="0.90"/>
+  <text x="934.5" y="188" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">16.23B</text>
+  <text x="232" y="238" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Dance Pop</text>
+  <rect x="250" y="208" width="120" height="43" rx="6" fill="rgb(60,194,212)" opacity="0.90"/>
+  <text x="309.5" y="236" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">98.85B</text>
+  <rect x="375" y="208" width="120" height="43" rx="6" fill="rgb(59,192,211)" opacity="0.90"/>
+  <text x="434.5" y="236" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">96.54B</text>
+  <rect x="500" y="208" width="120" height="43" rx="6" fill="rgb(60,196,214)" opacity="0.90"/>
+  <text x="559.5" y="236" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">103.36B</text>
+  <rect x="625" y="208" width="120" height="43" rx="6" fill="rgb(46,159,181)" opacity="0.90"/>
+  <text x="684.5" y="236" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">43.54B</text>
+  <rect x="750" y="208" width="120" height="43" rx="6" fill="rgb(66,211,227)" opacity="0.90"/>
+  <text x="809.5" y="236" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">134.82B</text>
+  <rect x="875" y="208" width="120" height="43" rx="6" fill="rgb(41,146,170)" opacity="0.90"/>
+  <text x="934.5" y="236" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">29.15B</text>
+  <text x="232" y="286" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Electronic / Instrumenta</text>
+  <rect x="250" y="256" width="120" height="43" rx="6" fill="rgb(34,126,152)" opacity="0.90"/>
+  <text x="309.5" y="284" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">12.44B</text>
+  <rect x="375" y="256" width="120" height="43" rx="6" fill="rgb(37,135,159)" opacity="0.90"/>
+  <text x="434.5" y="284" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">18.57B</text>
+  <rect x="500" y="256" width="120" height="43" rx="6" fill="rgb(31,121,147)" opacity="0.90"/>
+  <text x="559.5" y="284" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">8.81B</text>
+  <rect x="625" y="256" width="120" height="43" rx="6" fill="rgb(26,108,136)" opacity="0.90"/>
+  <text x="684.5" y="284" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">3.02B</text>
+  <rect x="750" y="256" width="120" height="43" rx="6" fill="rgb(35,131,156)" opacity="0.90"/>
+  <text x="809.5" y="284" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">15.68B</text>
+  <rect x="875" y="256" width="120" height="43" rx="6" fill="rgb(30,116,143)" opacity="0.90"/>
+  <text x="934.5" y="284" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">6.37B</text>
+  <text x="232" y="334" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Hip-Hop / Rap</text>
+  <rect x="250" y="304" width="120" height="43" rx="6" fill="rgb(55,181,201)" opacity="0.90"/>
+  <text x="309.5" y="332" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">76.46B</text>
+  <rect x="375" y="304" width="120" height="43" rx="6" fill="rgb(54,178,198)" opacity="0.90"/>
+  <text x="434.5" y="332" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">71.40B</text>
+  <rect x="500" y="304" width="120" height="43" rx="6" fill="rgb(57,188,207)" opacity="0.90"/>
+  <text x="559.5" y="332" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">88.83B</text>
+  <rect x="625" y="304" width="120" height="43" rx="6" fill="rgb(38,138,163)" opacity="0.90"/>
+  <text x="684.5" y="332" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">21.82B</text>
+  <rect x="750" y="304" width="120" height="43" rx="6" fill="rgb(59,193,211)" opacity="0.90"/>
+  <text x="809.5" y="332" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">98.41B</text>
+  <rect x="875" y="304" width="120" height="43" rx="6" fill="rgb(35,130,155)" opacity="0.90"/>
+  <text x="934.5" y="332" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">14.63B</text>
+  <text x="232" y="382" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Indie / Mood</text>
+  <rect x="250" y="352" width="120" height="43" rx="6" fill="rgb(45,155,177)" opacity="0.90"/>
+  <text x="309.5" y="380" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">39.11B</text>
+  <rect x="375" y="352" width="120" height="43" rx="6" fill="rgb(48,164,185)" opacity="0.90"/>
+  <text x="434.5" y="380" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">50.42B</text>
+  <rect x="500" y="352" width="120" height="43" rx="6" fill="rgb(43,149,172)" opacity="0.90"/>
+  <text x="559.5" y="380" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">32.66B</text>
+  <rect x="625" y="352" width="120" height="43" rx="6" fill="rgb(36,133,158)" opacity="0.90"/>
+  <text x="684.5" y="380" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">17.29B</text>
+  <rect x="750" y="352" width="120" height="43" rx="6" fill="rgb(49,167,188)" opacity="0.90"/>
+  <text x="809.5" y="380" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">54.43B</text>
+  <rect x="875" y="352" width="120" height="43" rx="6" fill="rgb(30,117,144)" opacity="0.90"/>
+  <text x="934.5" y="380" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">7.04B</text>
+  <text x="232" y="430" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Live / Performance</text>
+  <rect x="250" y="400" width="120" height="43" rx="6" fill="rgb(37,136,161)" opacity="0.90"/>
+  <text x="309.5" y="428" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">19.89B</text>
+  <rect x="375" y="400" width="120" height="43" rx="6" fill="rgb(41,145,169)" opacity="0.90"/>
+  <text x="434.5" y="428" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">28.31B</text>
+  <rect x="500" y="400" width="120" height="43" rx="6" fill="rgb(40,143,167)" opacity="0.90"/>
+  <text x="559.5" y="428" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">25.91B</text>
+  <rect x="625" y="400" width="120" height="43" rx="6" fill="rgb(34,127,153)" opacity="0.90"/>
+  <text x="684.5" y="428" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">12.91B</text>
+  <rect x="750" y="400" width="120" height="43" rx="6" fill="rgb(39,141,165)" opacity="0.90"/>
+  <text x="809.5" y="428" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">24.48B</text>
+  <rect x="875" y="400" width="120" height="43" rx="6" fill="rgb(26,107,135)" opacity="0.90"/>
+  <text x="934.5" y="428" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">2.88B</text>
+  <text x="232" y="478" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Pop / Contemporary</text>
+  <rect x="250" y="448" width="120" height="43" rx="6" fill="rgb(68,216,231)" opacity="0.90"/>
+  <text x="309.5" y="476" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">144.74B</text>
+  <rect x="375" y="448" width="120" height="43" rx="6" fill="rgb(70,220,235)" opacity="0.90"/>
+  <text x="434.5" y="476" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">153.96B</text>
+  <rect x="500" y="448" width="120" height="43" rx="6" fill="rgb(61,198,216)" opacity="0.90"/>
+  <text x="559.5" y="476" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">107.54B</text>
+  <rect x="625" y="448" width="120" height="43" rx="6" fill="rgb(48,163,184)" opacity="0.90"/>
+  <text x="684.5" y="476" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">48.98B</text>
+  <rect x="750" y="448" width="120" height="43" rx="6" fill="rgb(69,219,234)" opacity="0.90"/>
+  <text x="809.5" y="476" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">152.40B</text>
+  <rect x="875" y="448" width="120" height="43" rx="6" fill="rgb(43,151,174)" opacity="0.90"/>
+  <text x="934.5" y="476" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">34.21B</text>
+  <text x="232" y="526" fill="#f4f7fb" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="13">Rock / Alt Energy</text>
+  <rect x="250" y="496" width="120" height="43" rx="6" fill="rgb(63,203,220)" opacity="0.90"/>
+  <text x="309.5" y="524" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">118.34B</text>
+  <rect x="375" y="496" width="120" height="43" rx="6" fill="rgb(66,210,226)" opacity="0.90"/>
+  <text x="434.5" y="524" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">131.69B</text>
+  <rect x="500" y="496" width="120" height="43" rx="6" fill="rgb(58,188,207)" opacity="0.90"/>
+  <text x="559.5" y="524" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">89.18B</text>
+  <rect x="625" y="496" width="120" height="43" rx="6" fill="rgb(43,150,173)" opacity="0.90"/>
+  <text x="684.5" y="524" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">33.65B</text>
+  <rect x="750" y="496" width="120" height="43" rx="6" fill="rgb(65,208,224)" opacity="0.90"/>
+  <text x="809.5" y="524" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">127.30B</text>
+  <rect x="875" y="496" width="120" height="43" rx="6" fill="rgb(47,162,183)" opacity="0.90"/>
+  <text x="934.5" y="524" fill="#f4f7fb" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">47.42B</text>
+  <text x="1146" y="685" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Spotify Streaming &amp; Music Trend Analysis</text>
+</svg>

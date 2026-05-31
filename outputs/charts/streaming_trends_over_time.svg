@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="44%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#151029"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1144" height="668" rx="8" fill="#0d1b2e" opacity="0.82" stroke="#26364f"/>
+  <rect x="28" y="26" width="1144" height="5" fill="url(#accent)"/>
+  <text x="54" y="72" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">Streaming Trends Over Time</text>
+  <text x="54" y="103" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Simulated monthly stream performance across the full processed catalog</text>
+  <polygon points="82,570 82.0,418.4 127.2,410.5 172.4,519.4 217.7,521.6 262.9,518.4 308.1,350.9 353.3,342.0 398.5,337.4 443.7,570.0 489.0,558.8 534.2,554.5 579.4,347.9 624.6,255.0 669.8,249.9 715.0,358.8 760.3,350.9 805.5,345.8 850.7,165.8 895.9,160.7 941.1,150.0 986.3,403.2 1031.6,410.9 1076.8,419.8 1122.0,239.2 1122,570" fill="#22d3ee" opacity="0.11"/>
+  <polyline points="82.0,418.4 127.2,410.5 172.4,519.4 217.7,521.6 262.9,518.4 308.1,350.9 353.3,342.0 398.5,337.4 443.7,570.0 489.0,558.8 534.2,554.5 579.4,347.9 624.6,255.0 669.8,249.9 715.0,358.8 760.3,350.9 805.5,345.8 850.7,165.8 895.9,160.7 941.1,150.0 986.3,403.2 1031.6,410.9 1076.8,419.8 1122.0,239.2" fill="none" stroke="#22d3ee" stroke-width="4" filter="url(#glow)"/>
+  <line x1="82" y1="150.0" x2="1122" y2="150.0" stroke="#22344d" stroke-width="1"/>
+  <text x="70" y="154.0" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="12">120.13B</text>
+  <line x1="82" y1="234.0" x2="1122" y2="234.0" stroke="#22344d" stroke-width="1"/>
+  <text x="70" y="238.0" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="12">117.75B</text>
+  <line x1="82" y1="318.0" x2="1122" y2="318.0" stroke="#22344d" stroke-width="1"/>
+  <text x="70" y="322.0" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="12">115.38B</text>
+  <line x1="82" y1="402.0" x2="1122" y2="402.0" stroke="#22344d" stroke-width="1"/>
+  <text x="70" y="406.0" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="12">113.01B</text>
+  <line x1="82" y1="486.0" x2="1122" y2="486.0" stroke="#22344d" stroke-width="1"/>
+  <text x="70" y="490.0" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="12">110.64B</text>
+  <line x1="82" y1="570.0" x2="1122" y2="570.0" stroke="#22344d" stroke-width="1"/>
+  <text x="70" y="574.0" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial" font-size="12">108.26B</text>
+  <circle cx="82.0" cy="418.4" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="82.0" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">Jan 2023</text>
+  <circle cx="262.9" cy="518.4" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="262.9" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">May 2023</text>
+  <circle cx="443.7" cy="570.0" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="443.7" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">Sep 2023</text>
+  <circle cx="624.6" cy="255.0" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="624.6" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">Jan 2024</text>
+  <circle cx="805.5" cy="345.8" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="805.5" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">May 2024</text>
+  <circle cx="986.3" cy="403.2" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="986.3" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">Sep 2024</text>
+  <circle cx="1122.0" cy="239.2" r="5" fill="#34d399" stroke="#07111f" stroke-width="2"/>
+  <text x="1122.0" y="604" fill="#9fb0c7" text-anchor="middle" font-family="Inter, Segoe UI, Arial" font-size="11">Dec 2024</text>
+  <text x="1146" y="685" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Spotify Streaming &amp; Music Trend Analysis</text>
+</svg>

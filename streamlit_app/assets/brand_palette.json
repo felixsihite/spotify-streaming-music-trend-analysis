@@ -1,0 +1,33 @@
+{
+  "project": "Spotify Streaming & Music Trend Analysis",
+  "theme": "Dark executive streaming intelligence",
+  "colors": {
+    "background": "#080B14",
+    "surface": "#0F172A",
+    "surface_alt": "#111827",
+    "border": "#1F2937",
+    "text_primary": "#F8FAFC",
+    "text_secondary": "#CBD5E1",
+    "spotify_green": "#1DB954",
+    "neon_blue": "#22D3EE",
+    "royal_blue": "#60A5FA",
+    "purple": "#8B5CF6",
+    "emerald": "#34D399",
+    "amber": "#F59E0B",
+    "rose": "#FB7185"
+  },
+  "chart_sequence": [
+    "#22D3EE",
+    "#8B5CF6",
+    "#34D399",
+    "#F59E0B",
+    "#FB7185",
+    "#60A5FA",
+    "#A3E635",
+    "#F472B6"
+  ],
+  "dashboard_screenshots": {
+    "executive_overview": "../../tableau/dashboard_screenshots/executive_overview.png",
+    "listener_market_intelligence": "../../tableau/dashboard_screenshots/listener_market_intelligence.png"
+  }
+}

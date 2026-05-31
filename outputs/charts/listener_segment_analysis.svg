@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="44%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#151029"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1144" height="668" rx="8" fill="#0d1b2e" opacity="0.82" stroke="#26364f"/>
+  <rect x="28" y="26" width="1144" height="5" fill="url(#accent)"/>
+  <text x="54" y="72" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">Listener Behavior Analysis</text>
+  <text x="54" y="103" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Stream share by deterministic listener behavior segment</text>
+  <text x="64" y="168" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Mainstream Power Listeners</text>
+  <rect x="270" y="150" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="150" width="820.0" height="24" rx="6" fill="#22d3ee" filter="url(#glow)" opacity="0.92"/>
+  <text x="1100.0" y="167" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">1460.98B</text>
+  <text x="64" y="210" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Catalog Loyalists</text>
+  <rect x="270" y="192" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="192" width="418.1" height="24" rx="6" fill="#a855f7" filter="url(#glow)" opacity="0.92"/>
+  <text x="698.1" y="209" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">744.97B</text>
+  <text x="64" y="252" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Mood Streamers</text>
+  <rect x="270" y="234" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="234" width="152.1" height="24" rx="6" fill="#34d399" filter="url(#glow)" opacity="0.92"/>
+  <text x="432.1" y="251" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">271.00B</text>
+  <text x="64" y="294" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Discovery Seekers</text>
+  <rect x="270" y="276" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="276" width="135.4" height="24" rx="6" fill="#3b82f6" filter="url(#glow)" opacity="0.92"/>
+  <text x="415.4" y="293" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">241.32B</text>
+  <text x="64" y="336" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Video Engagers</text>
+  <rect x="270" y="318" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="318" width="7.5" height="24" rx="6" fill="#fb4d67" filter="url(#glow)" opacity="0.92"/>
+  <text x="287.5" y="335" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">13.37B</text>
+  <text x="64" y="378" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Trend Chasers</text>
+  <rect x="270" y="360" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="360" width="4.0" height="24" rx="6" fill="#f59e0b" filter="url(#glow)" opacity="0.92"/>
+  <text x="284.0" y="377" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">14.58M</text>
+  <text x="1146" y="685" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Spotify Streaming &amp; Music Trend Analysis</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="44%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#151029"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect x="28" y="26" width="1144" height="668" rx="8" fill="#0d1b2e" opacity="0.82" stroke="#26364f"/>
+  <rect x="28" y="26" width="1144" height="5" fill="url(#accent)"/>
+  <text x="54" y="72" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="800">Viral Music Trend Detection</text>
+  <text x="54" y="103" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15">Highest viral-index tracks for short-window promotion monitoring</text>
+  <text x="64" y="168" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - Safety Zone</text>
+  <rect x="270" y="150" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="150" width="820.0" height="24" rx="6" fill="#22d3ee" filter="url(#glow)" opacity="0.92"/>
+  <text x="1100.0" y="167" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">78</text>
+  <text x="64" y="210" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - Intro</text>
+  <rect x="270" y="192" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="192" width="804.0" height="24" rx="6" fill="#a855f7" filter="url(#glow)" opacity="0.92"/>
+  <text x="1084.0" y="209" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">76</text>
+  <text x="64" y="252" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - Future</text>
+  <rect x="270" y="234" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="234" width="790.9" height="24" rx="6" fill="#34d399" filter="url(#glow)" opacity="0.92"/>
+  <text x="1070.9" y="251" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">75</text>
+  <text x="64" y="294" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - Arson</text>
+  <rect x="270" y="276" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="276" width="753.0" height="24" rx="6" fill="#3b82f6" filter="url(#glow)" opacity="0.92"/>
+  <text x="1033.0" y="293" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">71</text>
+  <text x="64" y="336" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">Galantis - My Universe - Galantis</text>
+  <rect x="270" y="318" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="318" width="749.1" height="24" rx="6" fill="#fb4d67" filter="url(#glow)" opacity="0.92"/>
+  <text x="1029.1" y="335" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">71</text>
+  <text x="64" y="378" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - Pandora's Box</text>
+  <rect x="270" y="360" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="360" width="746.4" height="24" rx="6" fill="#f59e0b" filter="url(#glow)" opacity="0.92"/>
+  <text x="1026.4" y="377" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">71</text>
+  <text x="64" y="420" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">BTS - Bad Decisions (with BT</text>
+  <rect x="270" y="402" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="402" width="746.1" height="24" rx="6" fill="#ec4899" filter="url(#glow)" opacity="0.92"/>
+  <text x="1026.1" y="419" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">71</text>
+  <text x="64" y="462" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - Blue Side (Outro)</text>
+  <rect x="270" y="444" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="444" width="726.4" height="24" rx="6" fill="#14b8a6" filter="url(#glow)" opacity="0.92"/>
+  <text x="1006.4" y="461" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">69</text>
+  <text x="64" y="504" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">j-hope - MORE</text>
+  <rect x="270" y="486" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="486" width="725.5" height="24" rx="6" fill="#22d3ee" filter="url(#glow)" opacity="0.92"/>
+  <text x="1005.5" y="503" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">69</text>
+  <text x="64" y="546" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">BTS - Yet To Come</text>
+  <rect x="270" y="528" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="528" width="705.0" height="24" rx="6" fill="#a855f7" filter="url(#glow)" opacity="0.92"/>
+  <text x="985.0" y="545" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">67</text>
+  <text x="64" y="588" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">RM - No.2 (with parkjiyoon)</text>
+  <rect x="270" y="570" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="570" width="704.1" height="24" rx="6" fill="#34d399" filter="url(#glow)" opacity="0.92"/>
+  <text x="984.1" y="587" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">67</text>
+  <text x="64" y="630" fill="#f4f7fb" font-family="Inter, Segoe UI, Arial" font-size="15">MAX - Burn It (feat. MAX)</text>
+  <rect x="270" y="612" width="820" height="24" rx="6" fill="#17263d"/>
+  <rect x="270" y="612" width="699.9" height="24" rx="6" fill="#3b82f6" filter="url(#glow)" opacity="0.92"/>
+  <text x="979.9" y="629" fill="#9fb0c7" font-family="Inter, Segoe UI, Arial" font-size="13">66</text>
+  <text x="1146" y="685" fill="#9fb0c7" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12">Spotify Streaming &amp; Music Trend Analysis</text>
+</svg>
