@@ -2,6 +2,8 @@
 
 Enterprise-level music analytics and streaming intelligence portfolio project built with Python, SQL, Tableau Public, and Streamlit.
 
+Live Streamlit demo: [spotify-streaming-music-trend-analysis-zncyrkerbkb4nzvsaxxwv2.streamlit.app](https://spotify-streaming-music-trend-analysis-zncyrkerbkb4nzvsaxxwv2.streamlit.app/)
+
 Dataset source: [Spotify Dataset on Kaggle](https://www.kaggle.com/datasets/sanjanchaudhari/spotify-dataset)
 
 ## Business Problem
